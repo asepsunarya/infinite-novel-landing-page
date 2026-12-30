@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Langganan | Lorelingo</title>
+<meta name="description" content="Lorelingo tanpa API key: 300 bab per bulan dengan satu harga.">
+<meta name="theme-color" content="#3347f5">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" hreflang="en" href="../subscribe.html">
+<link rel="alternate" hreflang="id" href="subscribe.html">
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke isi</a>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="../assets/logo-light.svg" alt="" width="38" height="38">Lorelingo</a>
+  <nav aria-label="Utama"><a href="index.html#how">Cara kerja</a><a href="index.html#phone">Di HP</a><a href="index.html#pricing">Harga</a></nav>
+  <div class="lang" aria-label="Bahasa"><a href="../subscribe.html" hreflang="en" lang="en">EN</a><a href="./subscribe.html" hreflang="id" lang="id" aria-current="true">ID</a></div>
+</div></header>
+
+<main id="main">
+<section class="band hero sub"><div class="wrap">
+  <div>
+    <h1>Langsung baca, tanpa repot mengatur</h1>
+    <p class="lead">Satu harga per bulan untuk 300 bab. Tanpa API key, tanpa akun Anthropic, dan tagihannya tidak membengkak saat kamu maraton baca.</p>
+  </div>
+  <div class="offer">
+    <h2>Langganan</h2>
+    <div class="price"><span id="price">Rp49.000</span> <small>per bulan</small></div>
+    <ul class="ticks"><li>300 bab setiap bulan</li><li>Bab yang sudah tersimpan bisa dibuka lagi gratis</li><li>Termasuk Auto dan Auto next</li><li>Bisa berhenti kapan saja</li></ul>
+    <a class="button" id="checkout" data-soon="Pendaftaran segera dibuka" href="#">Berlangganan</a>
+    <p class="note">Hari ini belum ada yang perlu dibayar. Nanti bisa lewat QRIS, e-wallet, atau transfer bank.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap count">
+  <div>
+    <h2>Apakah 300 bab cukup untukmu?</h2>
+    <p class="lead">Geser sesuai jumlah bab baru yang biasa kamu baca dalam sehari.</p>
+    <label for="daily"><output id="dailyText" for="daily">8</output> <span>bab per hari</span></label>
+    <input id="daily" type="range" min="1" max="25" value="8">
+  </div>
+  <div class="gauge">
+    <div class="price"><span id="monthly">240</span> <small>bab per bulan</small></div>
+    <div class="fill"><i id="used" style="width:60%"></i><b style="left:75%">300</b></div>
+    <p id="verdict" role="status" data-fits="Cukup, masih sisa {n} bab." data-exact="Pas sekali." data-over="Lebih {n} bab dari jatah langganan. Dengan API key sendiri tidak ada batas jumlah bab.">Cukup, masih sisa 60 bab.</p>
+  </div>
+</div></section>
+
+<section class="band steps"><div class="wrap">
+  <h2>Mana yang cocok untukmu</h2>
+  <table class="versus">
+    <thead><tr><td></td><th scope="col">Langganan</th><th scope="col">API key sendiri</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Yang kamu bayar</th><td data-l="Langganan">Rp49.000 per bulan</td><td data-l="API key sendiri">Ke Anthropic, sesuai pemakaian</td></tr>
+      <tr><th scope="row">Sebelum mulai</th><td data-l="Langganan">Masuk ke akun</td><td data-l="API key sendiri">Buat API key dan isi saldo di Claude Console</td></tr>
+      <tr><th scope="row">Jumlah bab</th><td data-l="Langganan">300 per bulan</td><td data-l="API key sendiri">Selama saldonya ada</td></tr>
+      <tr><th scope="row">Model penerjemah</th><td data-l="Langganan">Claude Haiku</td><td data-l="API key sendiri">Haiku, Sonnet, atau Opus</td></tr>
+      <tr><th scope="row">Paling cocok untuk</th><td data-l="Langganan">Membaca tiap hari tanpa repot</td><td data-l="API key sendiri">Hasil terjemahan terbaik, atau yang membaca sangat banyak</td></tr>
+    </tbody>
+  </table>
+  <div class="actions"><a class="button" href="index.html#install">Mulai gratis dengan API key sendiri</a></div>
+</div></section>
+
+<section class="band faq"><div class="wrap">
+  <h2>Tentang langganan</h2>
+  <div>
+    <details open><summary>Apa yang dihitung satu bab?</summary><p>Satu halaman sampai sekitar 3.000 kata. Halaman yang lebih panjang dihitung dua. Membuka bab yang sudah diterjemahkan tidak dihitung.</p></details>
+    <details><summary>Bagaimana kalau jatahnya habis?</summary><p>Bab yang tersimpan tetap bisa dibaca. Untuk bab baru, tunggu bulan berikutnya atau pakai API key sendiri.</p></details>
+    <details><summary>Apakah sisa bab bisa dibawa ke bulan depan?</summary><p>Tidak. Jatahnya kembali ke 300 setiap bulan.</p></details>
+    <details><summary>Apa yang terjadi kalau aku berhenti?</summary><p>Sisa jatah tetap bisa dipakai sampai akhir bulan yang sudah dibayar. Buku-bukumu tetap ada di komputer dan HP.</p></details>
+    <details><summary>Apakah kalian bisa membaca yang aku terjemahkan?</summary><p>Dengan langganan, teks halaman melewati server kami menuju Anthropic. Teksnya tidak akan disimpan, hanya jumlah bab yang terpakai.</p></details>
+    <details><summary>Kapan bisa mendaftar?</summary><p>Pendaftaran belum dibuka. Ketentuan lengkapnya, termasuk pengembalian dana, akan ada di situs ini sebelum dibuka.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="" width="38" height="38">Lorelingo</a><a href="subscribe.html">Langganan</a><a href="privacy.html">Privasi</a><a href="terms.html">Ketentuan</a>
+</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
