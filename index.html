@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lorelingo: read web novels in your language</title>
+<meta name="description" content="A browser extension that translates web novels into natural Indonesian, keeps mage, mana and skill names as they are, and saves every chapter for your phone.">
+<meta property="og:title" content="Lorelingo: read web novels in your language">
+<meta property="og:description" content="Translation that reads like a novel. Fantasy terms stay the way fans know them.">
+<meta name="theme-color" content="#3347f5">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="var(--plate, #3347f5)"/><path d="M50 42c-7-6-16-8-26-7v32c10-1 19 1 26 7 7-6 16-8 26-7V35c-10-1-19 1-26 7z" fill="var(--book, #fff)"/><path d="M50 45v27" stroke="var(--plate, #3347f5)" stroke-width="4" stroke-linecap="round"/><circle cx="68" cy="23" r="8" fill="#ffc93c"/></symbol>
+  <symbol id="orbit" viewBox="0 0 100 150"><g fill="none" stroke="#fff" stroke-width="2.500"><circle cx="50" cy="96" r="34" opacity=".55"/><circle cx="50" cy="96" r="22"/></g><circle cx="50" cy="96" r="9" fill="#ffc93c"/><circle cx="80" cy="80" r="4.500" fill="#fff"/><circle cx="31" cy="107" r="3.500" fill="#fff"/></symbol>
+  <symbol id="tower" viewBox="0 0 100 150"><path d="M34 150V84h32v66z" fill="#a9b2fa"/><path d="M30 84V72h8v5h8v-5h8v5h8v-5h8v12z" fill="#cfd4fb"/><path d="M46 150v-20a4 4 0 0 1 8 0v20z" fill="#14172e"/><circle cx="78" cy="62" r="7" fill="#ffc93c"/></symbol>
+  <symbol id="crown" viewBox="0 0 100 150"><path d="M20 118V80l15 16 15-24 15 24 15-16v38zM20 124h60v7H20z" fill="#14172e"/></symbol>
+  <symbol id="blade" viewBox="0 0 100 150"><path d="M72 62L36 112l8 6 36-50z" fill="#14172e"/><path d="M28 106l22 16" stroke="#3347f5" stroke-width="6" stroke-linecap="round"/><path d="M36 117l-9 13" stroke="#14172e" stroke-width="6" stroke-linecap="round"/><g fill="#fff"><circle cx="26" cy="74" r="3"/><circle cx="42" cy="66" r="2.500"/><circle cx="78" cy="106" r="3"/><circle cx="66" cy="128" r="2.500"/></g></symbol>
+  <symbol id="sea" viewBox="0 0 100 150"><path d="M30 118V86h12v32zM44 118V72h14v46zM60 118V92h11v26z" fill="#bfe9df"/><path d="M0 104q12.500-9 25 0t25 0 25 0 25 0v46H0z" fill="#0b7a6c" opacity=".72"/><path d="M0 104q12.500-9 25 0t25 0 25 0 25 0M0 122q12.500-9 25 0t25 0 25 0 25 0" fill="none" stroke="#fff" stroke-width="2.500"/></symbol>
+  <symbol id="flask" viewBox="0 0 100 150"><path d="M43 68h14v22l17 32a7 7 0 0 1-6 10H32a7 7 0 0 1-6-10l17-32z" fill="#fff"/><path d="M35.500 104h29l9 17a7 7 0 0 1-6 11h-35a7 7 0 0 1-6-11z" fill="#ffc93c"/><path d="M40 67h20" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="46" cy="118" r="4" fill="#d9502e"/><circle cx="57" cy="112" r="2.500" fill="#d9502e"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="brand" href="#top" style="--plate:#fff;--book:#3347f5"><svg aria-hidden="true"><use href="#logo"/></svg>Lorelingo</a>
+  <nav aria-label="Main"><a href="#difference">The difference</a><a href="#how">How it works</a><a href="#phone">On your phone</a><a href="#pricing">Pricing</a><a href="#questions">Questions</a></nav>
+</div></header>
+
+<main id="main">
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Read web novels in your own language</h1>
+    <p class="lead">Lorelingo translates the chapter right on the page. Characters talk like people, and a mage is still called a mage.</p>
+    <div class="actions"><a class="button light" data-get="chrome" href="#pricing">Add to Chrome</a></div>
+    <p class="small">Free with your own API key. English to Indonesian first, Spanish and Brazilian Portuguese next.</p>
+  </div>
+  <div class="page" role="group" aria-label="Example chapter">
+    <div class="site">The Star Mage, sample chapter written for this page</div>
+    <div id="id" lang="id">
+      <h2>Bab 12: Ujian di Aula Kaca</h2>
+      <p>Aula itu sunyi. Cahaya pagi pecah menjadi garis-garis tipis di lantai.</p>
+      <p>“Kau gugup?” tanya Rena, tanpa menoleh.</p>
+      <p>“Sedikit.” Ia mengepalkan tangan, merasakan <mark>mana</mark> berdesir di ujung jarinya. “Lebih banyak penasaran.”</p>
+      <p>Seorang <mark>mage</mark> tua berdiri di ujung ruangan. “Aturannya sederhana,” katanya. “Buat satu <mark>spell</mark> yang belum pernah kulihat.”</p>
+    </div>
+    <div id="en" hidden>
+      <h2>Chapter 12: The Glass Hall Exam</h2>
+      <p>The hall was silent. Morning light broke into thin lines across the floor.</p>
+      <p>“Are you nervous?” Rena asked, without turning around.</p>
+      <p>“A little.” He clenched his fist and felt the <mark>mana</mark> stir at his fingertips. “Mostly curious.”</p>
+      <p>An old <mark>mage</mark> stood at the far end of the room. “The rule is simple,” he said. “Make one <mark>spell</mark> I have never seen.”</p>
+    </div>
+    <div class="bar"><span id="state" role="status">Translated to Indonesian</span><button id="toggle" type="button">Show original</button></div>
+  </div>
+</div></section>
+
+<section class="band" id="difference"><div class="wrap">
+  <h2>You can hear the difference in one line</h2>
+  <p class="lead">Word-for-word translation gets the meaning across and loses the story. Here is the same sentence, both ways, in Indonesian.</p>
+  <ul class="lines">
+    <li><div class="word" lang="id"><small lang="en">Word for word</small>“Apakah <b>Anda</b> gugup?” tanya Rena.</div><div class="ours" lang="id"><small lang="en">Lorelingo</small>“<b>Kau</b> gugup?” tanya Rena.</div><div class="why"><q>“Are you nervous?” Rena asked.</q><em style="font-style:normal">Anda</em> is how a bank writes to you. Friends say <em style="font-style:normal">kau</em>.</div></li>
+    <li><div class="word" lang="id"><small lang="en">Word for word</small><b>Penyihir</b> tua itu merapal <b>mantra</b>.</div><div class="ours" lang="id"><small lang="en">Lorelingo</small><b>Mage</b> tua itu merapal <b>spell</b>.</div><div class="why"><q>The old mage cast a spell.</q>Fans know these words in English, so they stay.</div></li>
+    <li><div class="word" lang="id"><small lang="en">Word for word</small><b>Inti Mana</b>-nya retak.</div><div class="ours" lang="id"><small lang="en">Lorelingo</small><b>Mana Core</b>-nya retak.</div><div class="why"><q>His Mana Core cracked.</q>Skill and item names keep one form in every chapter. Edit the word list to make it yours.</div></li>
+  </ul>
+</div></section>
+
+<section class="band steps" id="how"><div class="wrap">
+  <h2>One click, then keep reading</h2>
+  <div class="three">
+    <div><div class="shot" aria-hidden="true"><i class="done"></i><i class="done" style="width:82%"></i><i class="done" style="width:93%"></i><i style="width:70%"></i><i style="width:88%"></i><span class="chip">Translating 84 of 170</span></div><h3>It works on the page you have open</h3><p>Paragraphs change in place from the top, so you can start before the chapter is done. The layout, links and italics stay, and the original is one click away.</p></div>
+    <div><div class="shot" aria-hidden="true"><div class="chapters"><span>Chapter 12 <em>Saved</em></span><span>Chapter 13 <em>Translating</em></span><span class="idle">Chapter 14</span></div></div><h3>It moves on without you</h3><p>Turn on Auto for a site and each new chapter translates as it opens. Auto next goes through up to 50 chapters in a row, within a daily spending limit you set.</p></div>
+    <div><div class="shot" aria-hidden="true"><div class="row"><div class="cover" style="--c:#3347f5;--w:92px"><svg><use href="#orbit"/></svg><b>The Star Mage</b></div><div class="cover" style="--c:#ffc93c;--t:#14172e;--w:92px"><svg><use href="#crown"/></svg><b>Crownless King</b></div></div></div><h3>Every chapter is kept</h3><p>Finished chapters go into your library and open without internet. Reading one again costs nothing.</p></div>
+  </div>
+</div></section>
+
+<section class="band phone-band" id="phone"><div class="wrap">
+  <div class="copy">
+    <h2>Translate on the computer, read in bed</h2>
+    <p class="lead">Scan one code and your shelf appears in the Lorelingo app. New chapters are waiting the next time you open it.</p>
+    <dl class="facts">
+      <div><dt>Made for long reading</dt><dd>Full screen, tap to turn the page, three backgrounds, and it remembers your place.</dd></div>
+      <div><dt>Works on the train</dt><dd>Chapters are stored on the phone, so you can read with no signal.</dd></div>
+      <div><dt>Only you can open them</dt><dd>Chapters are locked on your computer before they are sent. The server that passes them on cannot read them.</dd></div>
+    </dl>
+    <div class="actions"><a class="button light" data-get="android" href="#phone">Get the Android app</a></div>
+  </div>
+  <div class="phone" role="img" aria-label="The app’s shelf: continue chapter 12 of The Star Mage, and six books with their progress">
+    <div class="top"><svg><use href="#logo"/></svg>Shelf</div>
+    <div class="go"><div class="cover" style="--c:#3347f5;--w:70px"><svg><use href="#orbit"/></svg><b>The Star Mage</b></div><div><small>Continue</small><strong>Chapter 12</strong><div class="meter"><i style="width:42%"></i></div><small>42%, 7 minutes left</small></div></div>
+    <div class="shelf">
+      <div><div class="cover" style="--c:#14172e"><svg><use href="#tower"/></svg><b>The Last Tower</b></div><div class="meter"><i style="width:96%"></i></div><small>58 / 60</small></div>
+      <div><div class="cover" style="--c:#ffc93c;--t:#14172e"><svg><use href="#crown"/></svg><b>Crownless King</b></div><div class="meter"><i style="width:13%"></i></div><small>12 / 95</small></div>
+      <div><div class="cover" style="--c:#cfe6f2;--t:#14172e"><svg><use href="#blade"/></svg><b>Winter Blade</b></div><div class="meter"></div><small>Not started</small></div>
+      <div><div class="cover" style="--c:#0b7a6c"><svg><use href="#sea"/></svg><b>Sunken City</b></div><div class="meter"><i style="width:100%"></i></div><small>Finished</small></div>
+      <div><div class="cover" style="--c:#d9502e"><svg><use href="#flask"/></svg><b>Street Alchemist</b></div><div class="meter"><i style="width:6%"></i></div><small>7 / 120</small></div>
+      <div><div class="cover" style="--c:#5b3aa8"><svg><use href="#orbit"/></svg><b>Moonlit Oath</b></div><div class="meter"><i style="width:30%"></i></div><small>11 / 36</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="pricing"><div class="wrap">
+  <h2>Bring your own key, or let us handle it</h2>
+  <div class="plans">
+    <div class="plan"><h3>Your own key</h3><div class="price">Free</div><p>You pay Anthropic directly for what you translate. We add nothing on top.</p>
+      <table class="costs"><caption>About what a 2,000-word chapter costs</caption><tbody><tr><th scope="row">Claude Haiku</th><td>under $0.01</td></tr><tr><th scope="row">Claude Sonnet</th><td>$0.05 to $0.10</td></tr><tr><th scope="row">Claude Opus</th><td>$0.10 to $0.20</td></tr></tbody></table>
+      <a class="button" data-get="chrome" href="#top">Add to Chrome</a></div>
+    <div class="plan main"><h3>Subscription</h3><div class="price">$5.99 <small>a month, planned</small></div><p>For readers who would rather not set up a key. The price may change before launch.</p>
+      <ul><li>No API key and no Anthropic account</li><li>300 chapters a month with Claude Haiku</li><li>See how many chapters you have left</li><li>Cancel at any time</li></ul>
+      <span class="button light">Opens after the free version</span></div>
+  </div>
+</div></section>
+
+<section class="band faq" id="questions"><div class="wrap">
+  <h2>Before you install</h2>
+  <div>
+    <details open><summary>Which sites does it work on?</summary><p>Pages where the chapter is ordinary text you can select. It does not work on chapters shown as images, and it does not open locked or paid chapters. You need access to the page yourself.</p></details>
+    <details><summary>Can I sign in with my Claude subscription instead of a key?</summary><p>No. Anthropic does not let other products use Claude.ai sign-in or subscription limits, so the free version needs an API key from Claude Console.</p></details>
+    <details><summary>Where does the text of the chapter go?</summary><p>With your own key, it goes from your browser to Anthropic and back. We do not receive it. The key stays in your browser. If you connect a phone, chapters pass through our server in a locked form that we cannot read.</p></details>
+    <details><summary>Can I be surprised by a bill?</summary><p>You choose the model, with its cost per chapter next to it. Auto stops at a daily limit, and unusually long pages ask first. You can also set a spending limit in Claude Console.</p></details>
+    <details><summary>Do you host novels?</summary><p>No. Lorelingo translates a page you opened, for your own reading. Translations are not shared between users.</p></details>
+    <details><summary>Is there an iPhone app?</summary><p>Not yet. Android comes first.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Lorelingo</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+  <p>Translations are made with Claude, an AI model by Anthropic, and can contain mistakes. Lorelingo is not made or endorsed by Anthropic. The books and excerpts on this page were made up for it.</p>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
