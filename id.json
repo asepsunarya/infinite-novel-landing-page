@@ -162,7 +162,6 @@
  "You pay": "Yang kamu bayar",
  "Anthropic, for what you use": "Ke Anthropic, sesuai pemakaian",
  "Before you start": "Sebelum mulai",
- "Sign in": "Masuk ke akun",
  "Create a key and add credit in Claude Console": "Buat API key dan isi saldo di Claude Console",
  "Chapters": "Jumlah bab",
  "300 a month": "300 per bulan",
@@ -180,10 +179,14 @@
  "Your saved chapters stay readable. For new ones, wait for the next month or add your own API key.": "Bab yang tersimpan tetap bisa dibaca. Untuk bab baru, tunggu bulan berikutnya atau pakai API key sendiri.",
  "Do unused chapters carry over?": "Apakah sisa bab bisa dibawa ke bulan depan?",
  "No. The count goes back to 300 each month.": "Tidak. Jatahnya kembali ke 300 setiap bulan.",
- "What happens when I cancel?": "Apa yang terjadi kalau aku berhenti?",
- "You keep the chapters until the end of the month you paid for. Your books stay on your computer and phone.": "Sisa jatah tetap bisa dipakai sampai akhir bulan yang sudah dibayar. Buku-bukumu tetap ada di komputer dan HP.",
  "Can you read what I translate?": "Apakah kalian bisa membaca yang aku terjemahkan?",
  "With the subscription, the page text passes through our server on its way to Anthropic. It will not be stored there, only the number of chapters used.": "Dengan langganan, teks halaman melewati server kami menuju Anthropic. Teksnya tidak akan disimpan, hanya jumlah bab yang terpakai.",
  "When can I sign up?": "Kapan bisa mendaftar?",
- "Sign-up is not open yet. The full terms, refunds included, will be on this site before it opens.": "Pendaftaran belum dibuka. Ketentuan lengkapnya, termasuk pengembalian dana, akan ada di situs ini sebelum dibuka."
+ "Sign-up is not open yet. The full terms, refunds included, will be on this site before it opens.": "Pendaftaran belum dibuka. Ketentuan lengkapnya, termasuk pengembalian dana, akan ada di situs ini sebelum dibuka.",
+ "No automatic renewal": "Tidak diperpanjang otomatis",
+ "Press Subscribe and pay": "Klik Berlangganan lalu bayar",
+ "How do I stop?": "Bagaimana cara berhenti?",
+ "Do nothing. You pay for 30 days at a time and nothing is charged on its own. Your books stay on your computer and phone.": "Tidak perlu melakukan apa-apa. Kamu membayar per 30 hari dan tidak ada tagihan otomatis. Buku-bukumu tetap ada di komputer dan HP.",
+ "Do I need an account?": "Apakah perlu membuat akun?",
+ "No. The extension makes a subscription code for you, and paying turns it on. Keep the code to use the same subscription in another browser.": "Tidak. Extension membuatkan kode langganan, dan kodenya aktif setelah dibayar. Simpan kodenya untuk memakai langganan yang sama di browser lain."
 }
