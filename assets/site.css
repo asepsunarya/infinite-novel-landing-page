@@ -44,7 +44,7 @@ a { color: var(--blue); text-underline-offset: 3px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 10px 28px; border: 0; border-radius: 999px; font: 900 17px/1.2 Nunito, system-ui, sans-serif; text-decoration: none; text-align: center; background: var(--blue); color: #fff; }
 a.button:hover { background: var(--blue-deep); }
 .button.light { background: #fff; color: var(--ink); } a.button.light:hover { background: var(--blue-soft); }
-.button.wait { background: var(--sunken); color: var(--soft); }
+.button.ghost { background: rgb(255 255 255 / .16); color: #fff; } a.button.ghost:hover { background: rgb(255 255 255 / .26); }
 
 header { position: sticky; top: 0; z-index: 5; background: var(--blue); color: #fff; padding: 12px max(5vw, 18px); }
 header .wrap { display: flex; align-items: center; gap: 26px; }
@@ -53,7 +53,11 @@ header a:hover { text-decoration: underline; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 21px; margin-right: auto; }
 .brand svg { width: 38px; height: 38px; }
 header nav { display: flex; gap: 26px; }
-@media (max-width: 760px) { header nav { display: none; } }
+.lang { display: flex; padding: 4px; border-radius: 99px; background: var(--blue-deep); }
+header .lang a { display: grid; place-items: center; min-width: 44px; height: 38px; padding: 0 10px; border-radius: 99px; font-weight: 900; font-size: 15px; }
+header .lang a:hover { text-decoration: none; background: rgb(255 255 255 / .14); }
+header .lang [aria-current] { background: #fff; color: var(--ink); }
+@media (max-width: 860px) { header nav { display: none; } }
 
 .hero { background: var(--blue); color: #fff; padding-top: clamp(32px, 5vw, 64px); padding-bottom: 0; overflow: clip; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
@@ -127,6 +131,15 @@ header nav { display: flex; gap: 26px; }
 .costs th, .costs td { padding: 9px 0; text-align: left; border-top: 2px solid var(--canvas); font-weight: 800; } .costs td { text-align: right; font-weight: 900; }
 @media (max-width: 820px) { .plans { grid-template-columns: minmax(0, 1fr); } }
 
+.install { background: var(--blue); color: #fff; }
+.install .wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.install .lead { color: var(--on-blue); }
+.install ol { list-style: none; padding: 0; counter-reset: step; display: grid; gap: 10px; }
+.install li { counter-increment: step; padding: 16px 22px 16px 66px; position: relative; border-radius: 26px; background: #fff; color: var(--soft); min-height: 62px; }
+.install li::before { content: counter(step); position: absolute; left: 14px; top: 13px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 99px; background: var(--blue-soft); color: var(--blue); font-weight: 900; }
+.install li b { color: var(--ink); font-weight: 900; } code { font: 700 .92em ui-monospace, Consolas, monospace; background: var(--canvas); color: var(--ink); padding: 2px 7px; border-radius: 8px; overflow-wrap: anywhere; }
+@media (max-width: 860px) { .install .wrap { grid-template-columns: minmax(0, 1fr); } }
+
 .faq { background: var(--surface); }
 .faq .wrap { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 80px); }
 details { border-top: 2px solid var(--canvas); } details:last-child { border-bottom: 2px solid var(--canvas); }
@@ -138,5 +151,5 @@ details p { color: var(--soft); padding-bottom: 20px; max-width: 40em; }
 footer { background: var(--ink); color: #b9bed8; padding: 44px max(5vw, 18px); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; } footer a.brand { color: #fff; text-decoration: none; } footer a { color: #fff; padding: 8px 0; } footer p { flex-basis: 100%; max-width: 62em; }
 
-.text { max-width: 720px; margin-inline: auto; } .text h1 { font-size: clamp(34px, 5vw, 50px); } .text h2 { font-size: 24px; margin: 38px 0 10px; } .text p, .text li { color: var(--soft); } .text p + p { margin-top: 12px; } .text ul { padding-left: 22px; display: grid; gap: 8px; } .text .todo { background: #fff0c2; color: var(--ink); padding: 0 5px; border-radius: 5px; }
+.text { max-width: 720px; margin-inline: auto; } .text h1 { font-size: clamp(34px, 5vw, 50px); } .text h2 { font-size: 24px; margin: 38px 0 10px; } .text p, .text li { color: var(--soft); } .text p + p { margin-top: 12px; } .text ul { padding-left: 22px; display: grid; gap: 8px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
