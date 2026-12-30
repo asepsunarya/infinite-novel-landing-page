@@ -3,15 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lorelingo: baca novel web dalam bahasamu</title>
-<meta name="description" content="Extension browser yang menerjemahkan novel web ke bahasa Indonesia yang luwes, mempertahankan istilah seperti mage dan mana, dan menyimpan setiap bab untuk dibaca di HP.">
-<meta property="og:title" content="Lorelingo: baca novel web dalam bahasamu">
-<meta property="og:description" content="Terjemahan yang enak dibaca seperti novel. Istilah fantasi tetap seperti yang dikenal pembaca.">
+<title>Akasalore: penerjemah novel web untuk Chrome dan Android</title>
+<meta name="description" content="Terjemahkan novel web ke bahasa Indonesia yang luwes, langsung di halamannya. Mage, mana, dan nama skill tetap apa adanya, dan tiap bab bisa dibaca di HP.">
+<!--seo-->
+<link rel="canonical" href="https://akasalore.com/id/">
+<link rel="alternate" hreflang="en" href="https://akasalore.com/">
+<link rel="alternate" hreflang="id" href="https://akasalore.com/id/">
+<link rel="alternate" hreflang="x-default" href="https://akasalore.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Akasalore">
+<meta property="og:title" content="Akasalore: penerjemah novel web untuk Chrome dan Android">
+<meta property="og:description" content="Terjemahkan novel web ke bahasa Indonesia yang luwes, langsung di halamannya. Mage, mana, dan nama skill tetap apa adanya, dan tiap bab bisa dibaca di HP.">
+<meta property="og:url" content="https://akasalore.com/id/">
+<meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://akasalore.com/assets/preview-id.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Akasalore: penerjemah novel web untuk Chrome dan Android">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://akasalore.com/#org","name":"Akasalore","url":"https://akasalore.com/","logo":"https://akasalore.com/assets/icon-512.png"},{"@type":"WebSite","@id":"https://akasalore.com/#site","name":"Akasalore","url":"https://akasalore.com/","inLanguage":["en","id"],"publisher":{"@id":"https://akasalore.com/#org"}},{"@type":"SoftwareApplication","name":"Akasalore","url":"https://akasalore.com/id/","description":"Terjemahkan novel web ke bahasa Indonesia yang luwes, langsung di halamannya. Mage, mana, dan nama skill tetap apa adanya, dan tiap bab bisa dibaca di HP.","inLanguage":"id","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Android","image":"https://akasalore.com/assets/preview-id.png","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"publisher":{"@id":"https://akasalore.com/#org"}},{"@type":"FAQPage","inLanguage":"id","mainEntity":[{"@type":"Question","name":"Bisa dipakai di situs apa saja?","acceptedAnswer":{"@type":"Answer","text":"Halaman yang babnya berupa teks biasa yang bisa diblok. Tidak bisa untuk bab berbentuk gambar, dan tidak membuka bab yang terkunci atau berbayar. Kamu sendiri harus punya akses ke halamannya."}},{"@type":"Question","name":"Bisa pakai langganan ChatGPT atau Claude, tanpa API key?","acceptedAnswer":{"@type":"Answer","text":"Tidak bisa. Langganan itu tidak mencakup pemakaian API di produk lain, jadi versi gratis butuh API key. OpenRouter punya beberapa model gratis kalau kamu mau mencoba dulu."}},{"@type":"Question","name":"Teks babnya dikirim ke mana?","acceptedAnswer":{"@type":"Answer","text":"Dengan API key sendiri, teksnya dikirim dari browsermu ke layanan AI pilihanmu lalu kembali. Kami tidak menerimanya, dan API key tetap di browsermu. Kalau kamu menyambungkan HP, bab melewati server kami dalam keadaan terkunci dan tidak bisa kami baca."}},{"@type":"Question","name":"Apakah tagihannya bisa tiba-tiba besar?","acceptedAnswer":{"@type":"Answer","text":"Kamu memilih modelnya sendiri, dengan biaya per bab tertulis di sebelahnya. Auto berhenti di batas harian, dan halaman yang sangat panjang minta persetujuan dulu."}},{"@type":"Question","name":"Apakah kalian menyediakan novel?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Akasalore menerjemahkan halaman yang kamu buka, untuk kamu baca sendiri. Terjemahan tidak dibagikan antar pengguna."}},{"@type":"Question","name":"Kenapa belum ada di Chrome Web Store?","acceptedAnswer":{"@type":"Answer","text":"Memang belum terdaftar di sana. Untuk sementara extension dipasang dari file, dan diperbarui dengan mengganti foldernya."}},{"@type":"Question","name":"Apakah ada aplikasi iPhone?","acceptedAnswer":{"@type":"Answer","text":"Belum. Android lebih dulu."}}]}]}</script>
+<!--/seo-->
 <meta name="theme-color" content="#3347f5">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="alternate" hreflang="en" href="../">
-<link rel="alternate" hreflang="id" href="./">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,7 +42,7 @@
 </svg>
 <a class="skip" href="#main">Langsung ke isi</a>
 <header><div class="wrap">
-  <a class="brand" href="#top" style="--plate:#fff;--book:#3347f5"><svg aria-hidden="true"><use href="#logo"/></svg>Lorelingo</a>
+  <a class="brand" href="#top" style="--plate:#fff;--book:#3347f5"><svg aria-hidden="true"><use href="#logo"/></svg>Akasalore</a>
   <nav aria-label="Utama"><a href="#difference">Bedanya</a><a href="#how">Cara kerja</a><a href="#phone">Di HP</a><a href="#pricing">Harga</a><a href="#questions">Tanya jawab</a></nav>
   <div class="lang" aria-label="Bahasa"><a href="../" hreflang="en" lang="en">EN</a><a href="./" hreflang="id" lang="id" aria-current="true">ID</a></div>
 </div></header>
@@ -34,7 +51,7 @@
 <section class="band hero" id="top"><div class="wrap">
   <div>
     <h1>Baca novel web dalam bahasamu sendiri</h1>
-    <p class="lead">Lorelingo menerjemahkan bab langsung di halamannya. Tokohnya berbicara seperti orang sungguhan, dan mage tetap disebut mage.</p>
+    <p class="lead">Akasalore menerjemahkan bab langsung di halamannya. Tokohnya berbicara seperti orang sungguhan, dan mage tetap disebut mage.</p>
     <div class="actions"><a class="button light" href="#install">Pasang di Chrome</a><a class="button ghost" href="#phone">Aplikasi Android</a></div>
     <p class="small">Gratis dengan API key sendiri. Sekarang menerjemahkan ke bahasa Indonesia, berikutnya Spanyol dan Portugis Brasil.</p>
   </div>
@@ -62,9 +79,9 @@
   <h2>Bedanya terasa dalam satu kalimat</h2>
   <p class="lead">Terjemahan kata per kata menyampaikan artinya, tetapi ceritanya hilang. Ini kalimat yang sama dengan dua cara.</p>
   <ul class="lines">
-    <li><div class="word" lang="id"><small>Kata per kata</small>“Apakah <b>Anda</b> gugup?” tanya Rena.</div><div class="ours" lang="id"><small>Lorelingo</small>“<b>Kau</b> gugup?” tanya Rena.</div><div class="why"><q>“Are you nervous?” Rena asked.</q><em style="font-style:normal">Anda</em> itu bahasa surat dari bank. Sesama teman bilang <em style="font-style:normal">kau</em>.</div></li>
-    <li><div class="word" lang="id"><small>Kata per kata</small><b>Penyihir</b> tua itu merapal <b>mantra</b>.</div><div class="ours" lang="id"><small>Lorelingo</small><b>Mage</b> tua itu merapal <b>spell</b>.</div><div class="why"><q>The old mage cast a spell.</q>Pembaca mengenal kata-kata ini dalam bahasa Inggris, jadi tetap dipakai.</div></li>
-    <li><div class="word" lang="id"><small>Kata per kata</small><b>Inti Mana</b>-nya retak.</div><div class="ours" lang="id"><small>Lorelingo</small><b>Mana Core</b>-nya retak.</div><div class="why"><q>His Mana Core cracked.</q>Nama skill dan benda tetap sama di setiap bab. Daftar istilahnya bisa kamu ubah.</div></li>
+    <li><div class="word" lang="id"><small>Kata per kata</small>“Apakah <b>Anda</b> gugup?” tanya Rena.</div><div class="ours" lang="id"><small>Akasalore</small>“<b>Kau</b> gugup?” tanya Rena.</div><div class="why"><q>“Are you nervous?” Rena asked.</q><em style="font-style:normal">Anda</em> itu bahasa surat dari bank. Sesama teman bilang <em style="font-style:normal">kau</em>.</div></li>
+    <li><div class="word" lang="id"><small>Kata per kata</small><b>Penyihir</b> tua itu merapal <b>mantra</b>.</div><div class="ours" lang="id"><small>Akasalore</small><b>Mage</b> tua itu merapal <b>spell</b>.</div><div class="why"><q>The old mage cast a spell.</q>Pembaca mengenal kata-kata ini dalam bahasa Inggris, jadi tetap dipakai.</div></li>
+    <li><div class="word" lang="id"><small>Kata per kata</small><b>Inti Mana</b>-nya retak.</div><div class="ours" lang="id"><small>Akasalore</small><b>Mana Core</b>-nya retak.</div><div class="why"><q>His Mana Core cracked.</q>Nama skill dan benda tetap sama di setiap bab. Daftar istilahnya bisa kamu ubah.</div></li>
   </ul>
 </div></section>
 
@@ -80,13 +97,13 @@
 <section class="band phone-band" id="phone"><div class="wrap">
   <div class="copy">
     <h2>Terjemahkan di komputer, baca sambil rebahan</h2>
-    <p class="lead">Pindai satu kode, dan rak bukumu muncul di aplikasi Lorelingo. Bab baru sudah menunggu saat kamu membukanya lagi.</p>
+    <p class="lead">Pindai satu kode, dan rak bukumu muncul di aplikasi Akasalore. Bab baru sudah menunggu saat kamu membukanya lagi.</p>
     <dl class="facts">
       <div><dt>Nyaman untuk membaca lama</dt><dd>Layar penuh, tap untuk membalik halaman, empat pilihan latar, dan posisi baca selalu diingat.</dd></div>
       <div><dt>Tetap jalan tanpa sinyal</dt><dd>Babnya tersimpan di HP, jadi bisa dibaca di mana saja.</dd></div>
       <div><dt>Hanya kamu yang bisa membukanya</dt><dd>Bab dikunci di komputermu sebelum dikirim. Server yang meneruskannya tidak bisa membaca isinya.</dd></div>
     </dl>
-    <div class="actions"><a class="button light" href="https://lorelingo.lorelingo.workers.dev/lorelingo.apk">Unduh untuk Android</a></div>
+    <div class="actions"><a class="button light" href="https://lorelingo.lorelingo.workers.dev/akasalore.apk">Unduh untuk Android</a></div>
     <p class="small">Versi 1.1.0. Untuk saat ini, sambungan ke HP hanya lewat undangan.</p>
   </div>
   <div class="phone" role="img" aria-label="Rak buku di aplikasi: lanjut baca bab 12 The Star Mage, dan enam buku dengan progresnya">
@@ -106,23 +123,23 @@
 <section class="band" id="pricing"><div class="wrap">
   <h2>Pakai API key sendiri, atau biar kami yang urus</h2>
   <div class="plans">
-    <div class="plan"><h3>API key sendiri</h3><div class="price">Gratis</div><p>Kamu membayar langsung ke Anthropic sesuai pemakaian. Tidak ada tambahan dari kami.</p>
-      <table class="costs"><caption>Perkiraan biaya satu bab 2.000 kata, ditagih Anthropic dalam dolar</caption><tbody><tr><th scope="row">Claude Haiku</th><td>di bawah Rp200</td></tr><tr><th scope="row">Claude Sonnet</th><td>Rp900–1.800</td></tr><tr><th scope="row">Claude Opus</th><td>Rp1.800–3.700</td></tr></tbody></table>
+    <div class="plan"><h3>API key sendiri</h3><div class="price">Gratis</div><p>Pakai Claude, Gemini, ChatGPT, DeepSeek, atau OpenRouter. Kamu membayar langsung ke mereka, tanpa tambahan dari kami.</p>
+      <table class="costs"><caption>Perkiraan biaya satu bab 2.000 kata, ditagih penyedianya dalam dolar</caption><tbody><tr><th scope="row">Claude Haiku</th><td>di bawah Rp200</td></tr><tr><th scope="row">DeepSeek Flash</th><td>sekitar $0,01</td></tr><tr><th scope="row">Gemini Flash-Lite</th><td>sekitar $0,02</td></tr><tr><th scope="row">Claude Sonnet</th><td>Rp900–1.800</td></tr><tr><th scope="row">Claude Opus</th><td>Rp1.800–3.700</td></tr></tbody></table>
       <a class="button" href="#install">Pasang di Chrome</a></div>
     <div class="plan main"><h3>Langganan</h3><div class="price">Rp49.000 <small>per bulan</small></div><p>Untuk yang tidak mau repot mengurus API key.</p>
-      <ul><li>Tanpa API key dan akun Anthropic</li><li>300 bab per bulan dengan Claude Haiku</li><li>Sisa kuota selalu terlihat</li><li>Bisa berhenti kapan saja</li></ul>
+      <ul><li>Tanpa perlu mengurus API key</li><li>300 bab per bulan dengan Claude Haiku</li><li>Sisa kuota selalu terlihat</li><li>Bisa berhenti kapan saja</li></ul>
       <a class="button light" href="subscribe.html">Lihat langganan</a></div>
   </div>
 </div></section>
 
 <section class="band install" id="install"><div class="wrap">
   <div><h2>Terpasang dalam dua menit</h2><p class="lead">Untuk Chrome dan Edge di komputer.</p>
-    <div class="actions"><a class="button light" href="../downloads/lorelingo-extension.zip" download>Unduh extension</a></div><p class="small">Versi 1.7.0, file ZIP</p></div>
+    <div class="actions"><a class="button light" href="../downloads/akasalore-extension.zip" download>Unduh extension</a></div><p class="small">Versi 1.9.0, file ZIP</p></div>
   <ol>
     <li><b>Ekstrak file-nya</b> ke folder yang tidak akan kamu pindahkan.</li>
     <li>Buka <code>chrome://extensions</code> dan nyalakan <b>Developer mode</b>.</li>
-    <li>Klik <b>Load unpacked</b> lalu pilih folder <code>lorelingo</code> itu.</li>
-    <li><b>Isi API key</b> dari Claude Console dan pilih modelnya.</li>
+    <li>Klik <b>Load unpacked</b> lalu pilih folder <code>akasalore</code> itu.</li>
+    <li><b>Isi API key</b> dari layanan AI pilihanmu, lalu pilih modelnya.</li>
     <li>Buka satu bab dan tekan <b>Alt+T</b>.</li>
   </ol>
 </div></section>
@@ -131,10 +148,10 @@
   <h2>Sebelum memasang</h2>
   <div>
     <details open><summary>Bisa dipakai di situs apa saja?</summary><p>Halaman yang babnya berupa teks biasa yang bisa diblok. Tidak bisa untuk bab berbentuk gambar, dan tidak membuka bab yang terkunci atau berbayar. Kamu sendiri harus punya akses ke halamannya.</p></details>
-    <details><summary>Bisa login dengan langganan Claude, tanpa API key?</summary><p>Tidak bisa. Anthropic tidak mengizinkan produk lain memakai login atau jatah langganan Claude.ai, jadi versi gratis butuh API key dari Claude Console.</p></details>
-    <details><summary>Teks babnya dikirim ke mana?</summary><p>Dengan API key sendiri, teksnya dikirim dari browsermu ke Anthropic lalu kembali. Kami tidak menerimanya, dan API key tetap di browsermu. Kalau kamu menyambungkan HP, bab melewati server kami dalam keadaan terkunci dan tidak bisa kami baca.</p></details>
-    <details><summary>Apakah tagihannya bisa tiba-tiba besar?</summary><p>Kamu memilih modelnya sendiri, dengan biaya per bab tertulis di sebelahnya. Auto berhenti di batas harian, dan halaman yang sangat panjang minta persetujuan dulu. Batas belanja juga bisa diatur di Claude Console.</p></details>
-    <details><summary>Apakah kalian menyediakan novel?</summary><p>Tidak. Lorelingo menerjemahkan halaman yang kamu buka, untuk kamu baca sendiri. Terjemahan tidak dibagikan antar pengguna.</p></details>
+    <details><summary>Bisa pakai langganan ChatGPT atau Claude, tanpa API key?</summary><p>Tidak bisa. Langganan itu tidak mencakup pemakaian API di produk lain, jadi versi gratis butuh API key. OpenRouter punya beberapa model gratis kalau kamu mau mencoba dulu.</p></details>
+    <details><summary>Teks babnya dikirim ke mana?</summary><p>Dengan API key sendiri, teksnya dikirim dari browsermu ke layanan AI pilihanmu lalu kembali. Kami tidak menerimanya, dan API key tetap di browsermu. Kalau kamu menyambungkan HP, bab melewati server kami dalam keadaan terkunci dan tidak bisa kami baca.</p></details>
+    <details><summary>Apakah tagihannya bisa tiba-tiba besar?</summary><p>Kamu memilih modelnya sendiri, dengan biaya per bab tertulis di sebelahnya. Auto berhenti di batas harian, dan halaman yang sangat panjang minta persetujuan dulu.</p></details>
+    <details><summary>Apakah kalian menyediakan novel?</summary><p>Tidak. Akasalore menerjemahkan halaman yang kamu buka, untuk kamu baca sendiri. Terjemahan tidak dibagikan antar pengguna.</p></details>
     <details><summary>Kenapa belum ada di Chrome Web Store?</summary><p>Memang belum terdaftar di sana. Untuk sementara extension dipasang dari file, dan diperbarui dengan mengganti foldernya.</p></details>
     <details><summary>Apakah ada aplikasi iPhone?</summary><p>Belum. Android lebih dulu.</p></details>
   </div>
@@ -142,7 +159,7 @@
 </main>
 
 <footer><div class="wrap">
-  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Lorelingo</a><a href="subscribe.html">Langganan</a><a href="privacy.html">Privasi</a><a href="terms.html">Ketentuan</a>
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Akasalore</a><a href="subscribe.html">Langganan</a><a href="privacy.html">Privasi</a><a href="terms.html">Ketentuan</a>
   <p>Judul buku dan cuplikan di halaman ini fiktif.</p>
 </div></footer>
 <script src="../assets/site.js"></script>
